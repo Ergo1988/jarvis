@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-jarvis-blue: #00e5ff;
+  --color-jarvis-dark: #050b14;
+  --color-jarvis-accent: #0088ff;
+  --color-jarvis-alert: #ffaa00;
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  background-color: var(--color-jarvis-dark);
+  color: var(--color-jarvis-blue);
+}
